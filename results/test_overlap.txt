@@ -1,0 +1,4 @@
+test/fungal infection/fungal_14_jpg.rf.512fa804d2fd018e03440e915a4264a5.jpg
+test/fungal infection/fungal_24_jpg.rf.6fe01d3e1fd151a8f3273c9a3e8d9286.jpg
+test/fungal infection/fungal_5_jpg.rf.3a4d21b44c7d21cb28b135ed1228caf9.jpg
+test/hypersensitivity dermatitis/hypersensitivity_25_jpg.rf.714c2822e926317f2ccae4f47c62fb89.jpg

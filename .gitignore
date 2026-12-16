@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Run outputs (large, re-created by the scripts)
+outputs*/
+logs/
+*.pth
+*.pt
+*.npy
+
+# Data (not redistributed)
+data/
+datasets/
