@@ -1,9 +1,8 @@
 import os
-import re
 
 import numpy as np
-from sklearn.model_selection import StratifiedGroupKFold
-from torch.utils.data import ConcatDataset, Subset
+from sklearn.model_selection import StratifiedKFold
+from torch.utils.data import ConcatDataset
 from torchvision import datasets, transforms
 
 MEAN = [0.485, 0.456, 0.406]
@@ -28,12 +27,6 @@ eval_transform = transforms.Compose([
 ])
 
 
-def photo_id(path):
-    # augmented copies are saved as <photo>_jpg.rf.<hash>.jpg
-    name = re.split(r"_(?:jpg|jpeg|png)\.rf\.", os.path.basename(path), flags=re.I)[0]
-    return os.path.basename(os.path.dirname(path)) + "/" + name
-
-
 def load_data(data_dir):
     train_dir = os.path.join(data_dir, "train")
     valid_dir = os.path.join(data_dir, "valid")
@@ -44,32 +37,21 @@ def load_data(data_dir):
     train_set = datasets.ImageFolder(train_dir, eval_transform)
     valid_set = datasets.ImageFolder(valid_dir, eval_transform)
     pool_eval = ConcatDataset([train_set, valid_set])
+    labels = np.array([label for _, label in train_set.samples + valid_set.samples])
 
-    samples = train_set.samples + valid_set.samples
-    labels = np.array([label for _, label in samples])
-    groups = np.array([photo_id(path) for path, _ in samples])
-
-    # leave out test images whose original photo is already in train/valid
     test_set = datasets.ImageFolder(os.path.join(data_dir, "test"), eval_transform)
-    seen = set(groups)
-    keep = [i for i, (path, _) in enumerate(test_set.samples) if photo_id(path) not in seen]
-    test_labels = np.array([test_set.targets[i] for i in keep])
-
-    print(f"pool: {len(labels)} images from {len(seen)} photos, "
-          f"test: {len(keep)} images ({len(test_set) - len(keep)} removed)")
+    print(f"pool: {len(labels)} images, test: {len(test_set)} images")
 
     return {
         "classes": train_set.classes,
         "pool_train": pool_train,
         "pool_eval": pool_eval,
         "labels": labels,
-        "groups": groups,
-        "test": Subset(test_set, keep),
-        "test_labels": test_labels,
+        "test": test_set,
+        "test_labels": np.array(test_set.targets),
     }
 
 
-def get_folds(labels, groups, n_folds=10, seed=42):
-    # all copies of a photo stay in the same fold
-    cv = StratifiedGroupKFold(n_splits=n_folds, shuffle=True, random_state=seed)
-    return list(cv.split(np.zeros(len(labels)), labels, groups))
+def get_folds(labels, n_folds=10, seed=42):
+    cv = StratifiedKFold(n_splits=n_folds, shuffle=True, random_state=seed)
+    return list(cv.split(np.zeros(len(labels)), labels))

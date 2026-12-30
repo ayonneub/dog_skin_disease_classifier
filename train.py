@@ -1,7 +1,9 @@
 import argparse
 import os
+import time
 
 import numpy as np
+import pandas as pd
 import torch
 import torch.nn as nn
 from torch.utils.data import DataLoader, Subset
@@ -56,11 +58,15 @@ def train_fold(name, train_loader, val_loader, class_weights, ckpt):
     model.to(device)
     criterion = nn.CrossEntropyLoss(weight=class_weights.to(device))
     best_loss = float("inf")
+    history = []
 
     def step(epoch, optimizer):
         nonlocal best_loss
+        start = time.time()
+        lr = optimizer.param_groups[0]["lr"]
         train_loss, train_acc = run_epoch(model, train_loader, criterion, optimizer)
         val_loss, val_acc = run_epoch(model, val_loader, criterion)
+        history.append([epoch, lr, train_loss, train_acc, val_loss, val_acc, time.time() - start])
         print(f"  epoch {epoch:2d}  train loss {train_loss:.4f} acc {train_acc:.4f}  "
               f"val loss {val_loss:.4f} acc {val_acc:.4f}", flush=True)
         if val_loss < best_loss:
@@ -95,13 +101,16 @@ def train_fold(name, train_loader, val_loader, class_weights, ckpt):
                 break
 
     model.load_state_dict(torch.load(ckpt, map_location=device))
+    history = pd.DataFrame(history, columns=["epoch", "lr", "train_loss", "train_acc",
+                                             "val_loss", "val_acc", "seconds"])
+    history.to_csv(ckpt.replace("_best.pth", "_history.csv"), index=False)
     return model
 
 
 def main():
     d = load_data(args.data)
     labels = d["labels"]
-    folds = get_folds(labels, d["groups"], args.folds, args.seed)
+    folds = get_folds(labels, args.folds, args.seed)
     test_loader = DataLoader(d["test"], batch_size=args.batch_size, num_workers=4)
 
     for name in args.models:

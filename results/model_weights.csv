@@ -1,0 +1,7 @@
+model,weight
+convnext_tiny,0.4282
+efficientnet_b0,0.0056
+efficientnet_b2,0.1242
+mobilenet_v3,0.0904
+resnet34,0.1571
+resnet50,0.1945

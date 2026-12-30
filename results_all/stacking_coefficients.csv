@@ -1,0 +1,9 @@
+model,share,own_class_coef
+convnext_tiny,0.1581,0.8006
+efficientnet_b0,0.1304,0.4077
+efficientnet_b2,0.1226,0.3713
+mobilenet_v3,0.1133,0.2649
+resnet34,0.127,0.4481
+resnet50,0.1075,0.5427
+vit_b_16,0.1333,0.6722
+dinov2_vitb14,0.1079,0.4729

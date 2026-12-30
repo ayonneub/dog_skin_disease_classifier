@@ -1,0 +1,8 @@
+model,epochs_mean,epochs_min,epochs_max,best_epoch_mean,best_epoch_min,best_epoch_max,minutes
+convnext_tiny,22.0,19,31,14.3,5,24,11.7
+efficientnet_b0,23.4,19,29,15.4,2,22,11.0
+efficientnet_b2,25.9,19,40,18.3,2,37,12.9
+mobilenet_v3,23.7,18,28,11.4,2,21,11.5
+resnet34,22.7,18,33,14.7,7,26,10.6
+resnet50,20.1,18,23,13.1,11,16,9.8
+vit_b_16,21.2,19,26,13.4,5,19,18.0

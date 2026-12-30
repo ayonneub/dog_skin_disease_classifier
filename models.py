@@ -41,6 +41,10 @@ def build_model(name, num_classes=4):
         model = models.resnet50(weights="IMAGENET1K_V1")
         model.fc = mlp_head(model.fc.in_features, num_classes)
         head = model.fc
+    elif name == "vit_b_16":
+        model = models.vit_b_16(weights="IMAGENET1K_V1")
+        model.heads = mlp_head(model.hidden_dim, num_classes)
+        head = model.heads
     else:
         raise ValueError(f"unknown model: {name}")
     return model, head
