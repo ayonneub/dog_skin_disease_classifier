@@ -19,6 +19,8 @@ parser.add_argument("--folds", type=int, default=10)
 parser.add_argument("--head-epochs", type=int, default=10)
 parser.add_argument("--epochs", type=int, default=30)
 parser.add_argument("--patience", type=int, default=7)
+parser.add_argument("--lr", type=float, default=1e-4, help="learning rate for full fine-tuning")
+parser.add_argument("--size", type=int, default=224, help="input image size")
 parser.add_argument("--batch-size", type=int, default=32)
 parser.add_argument("--gpu", type=int, default=0)
 parser.add_argument("--seed", type=int, default=42)
@@ -86,7 +88,7 @@ def train_fold(name, train_loader, val_loader, class_weights, ckpt):
     # phase 2: fine-tune the whole network
     for p in model.parameters():
         p.requires_grad = True
-    optimizer = torch.optim.AdamW(model.parameters(), lr=1e-4, weight_decay=1e-4)
+    optimizer = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=1e-4)
     scheduler = torch.optim.lr_scheduler.CosineAnnealingLR(optimizer, T_max=args.epochs, eta_min=1e-6)
     stop_loss, wait = float("inf"), 0
     for epoch in range(args.head_epochs + 1, args.head_epochs + args.epochs + 1):
@@ -108,9 +110,9 @@ def train_fold(name, train_loader, val_loader, class_weights, ckpt):
 
 
 def main():
-    d = load_data(args.data)
+    d = load_data(args.data, args.size)
     labels = d["labels"]
-    folds = get_folds(labels, args.folds, args.seed)
+    folds = get_folds(labels, d["groups"], args.folds, args.seed)
     test_loader = DataLoader(d["test"], batch_size=args.batch_size, num_workers=4)
 
     for name in args.models:

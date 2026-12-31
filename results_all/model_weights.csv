@@ -1,9 +1,9 @@
 model,weight
-convnext_tiny,0.3282
-efficientnet_b0,0.0000
-efficientnet_b2,0.0923
-mobilenet_v3,0.0546
-resnet34,0.0827
-resnet50,0.1677
-vit_b_16,0.2745
-dinov2_vitb14,0.0000
+convnext_tiny,0.2223
+efficientnet_b0,0.0549
+efficientnet_b2,0.0364
+mobilenet_v3,0.0242
+resnet34,0.0624
+resnet50,0.0986
+vit_b_16,0.0946
+dinov2_ft,0.4067

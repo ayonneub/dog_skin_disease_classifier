@@ -1,48 +1,48 @@
 soft_voting (cross-validation)
                              precision    recall  f1-score   support
 
-       bacterial dermatosis     0.6127    0.7699    0.6824       113
-           fungal infection     0.7487    0.6266    0.6822       233
-                    healthy     0.9074    0.9351    0.9211       262
-hypersensitivity dermatitis     0.6065    0.6104    0.6084       154
+       bacterial dermatosis     0.5659    0.6636    0.6109       110
+           fungal infection     0.6548    0.5609    0.6042       230
+                    healthy     0.8817    0.9389    0.9094       262
+hypersensitivity dermatitis     0.5364    0.5260    0.5311       154
 
-                   accuracy                         0.7507       762
-                  macro avg     0.7188    0.7355    0.7235       762
-               weighted avg     0.7544    0.7507    0.7494       762
+                   accuracy                         0.6997       756
+                  macro avg     0.6597    0.6724    0.6639       756
+               weighted avg     0.6964    0.6997    0.6961       756
 
 soft_voting (test)
                              precision    recall  f1-score   support
 
-       bacterial dermatosis     0.6429    0.6429    0.6429        28
-           fungal infection     0.7838    0.5000    0.6105        58
-                    healthy     0.9275    0.9697    0.9481        66
-hypersensitivity dermatitis     0.4821    0.7105    0.5745        38
+       bacterial dermatosis     0.5172    0.5357    0.5263        28
+           fungal infection     0.6735    0.5690    0.6168        58
+                    healthy     0.9130    0.9545    0.9333        66
+hypersensitivity dermatitis     0.4884    0.5526    0.5185        38
 
-                   accuracy                         0.7263       190
-                  macro avg     0.7091    0.7058    0.6940       190
-               weighted avg     0.7526    0.7263    0.7254       190
+                   accuracy                         0.6947       190
+                  macro avg     0.6480    0.6530    0.6487       190
+               weighted avg     0.6966    0.6947    0.6938       190
 
 stacking (cross-validation)
                              precision    recall  f1-score   support
 
-       bacterial dermatosis     0.6696    0.6814    0.6754       113
-           fungal infection     0.6708    0.6996    0.6849       233
-                    healthy     0.9170    0.9275    0.9222       262
-hypersensitivity dermatitis     0.6115    0.5519    0.5802       154
+       bacterial dermatosis     0.5728    0.5364    0.5540       110
+           fungal infection     0.5889    0.6478    0.6170       230
+                    healthy     0.9037    0.9313    0.9173       262
+hypersensitivity dermatitis     0.5538    0.4675    0.5070       154
 
-                   accuracy                         0.7454       762
-                  macro avg     0.7172    0.7151    0.7157       762
-               weighted avg     0.7433    0.7454    0.7439       762
+                   accuracy                         0.6931       756
+                  macro avg     0.6548    0.6458    0.6488       756
+               weighted avg     0.6885    0.6931    0.6895       756
 
 stacking (test)
                              precision    recall  f1-score   support
 
-       bacterial dermatosis     0.6000    0.5357    0.5660        28
-           fungal infection     0.7073    0.5000    0.5859        58
-                    healthy     0.9275    0.9697    0.9481        66
-hypersensitivity dermatitis     0.4727    0.6842    0.5591        38
+       bacterial dermatosis     0.6522    0.5357    0.5882        28
+           fungal infection     0.6066    0.6379    0.6218        58
+                    healthy     0.9143    0.9697    0.9412        66
+hypersensitivity dermatitis     0.5833    0.5526    0.5676        38
 
-                   accuracy                         0.7053       190
-                  macro avg     0.6769    0.6724    0.6648       190
-               weighted avg     0.7211    0.7053    0.7034       190
+                   accuracy                         0.7211       190
+                  macro avg     0.6891    0.6740    0.6797       190
+               weighted avg     0.7155    0.7211    0.7170       190
 

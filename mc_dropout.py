@@ -123,7 +123,7 @@ def main():
     d = load_data(args.data)
     labels, classes = d["labels"], d["classes"]
     test_labels = d["test_labels"]
-    folds = get_folds(labels, args.folds, args.seed)
+    folds = get_folds(labels, d["groups"], args.folds, args.seed)
     test_paths = [p for p, _ in d["test"].samples]
     pool_paths = [p for ds in d["pool_eval"].datasets for p, _ in ds.samples]
     models = args.models

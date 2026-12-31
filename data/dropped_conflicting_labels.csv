@@ -1,0 +1,7 @@
+file,label,source
+train/bacterial dermatosis/roboflow_v1__bacterial_55_jpg.rf.f54fdc9c1a7ace858c38fcb9cf53491e.jpg,bacterial dermatosis,roboflow_v2
+train/fungal infection/roboflow_v1__fungal_36_jpg.rf.3a24c279eceed40ffad192193096bb5b.jpg,fungal infection,roboflow_v2
+train/bacterial dermatosis/roboflow_v1__bacterial_414_jpg.rf.5b4dd9e76c49495c42f64bcde80fc651.jpg,bacterial dermatosis,roboflow_v2
+train/fungal infection/kaggle__1000010655_x16_jpg.rf.412e1b7f560d2516108e5acf26585055.jpg,fungal infection,kaggle
+test/bacterial dermatosis/roboflow_v2__bacterial_116_jpg.rf.358da023cac8ed7566e8b0b27df26994.jpg,bacterial dermatosis,roboflow_v1
+test/fungal infection/roboflow_v1__fungal_338_jpg.rf.b112798775e48b2b131eca850c8f91b1.jpg,fungal infection,roboflow_v2

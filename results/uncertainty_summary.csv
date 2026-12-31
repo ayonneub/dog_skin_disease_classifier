@@ -1,7 +1,7 @@
 split,measure,mean_correct,mean_wrong,auroc_error_detection
-oof,1 - confidence,0.2385,0.4849,0.8360
-oof,entropy,0.6314,1.0614,0.8206
-oof,mutual information,0.0069,0.0101,0.6895
-test,1 - confidence,0.2610,0.4091,0.7275
-test,entropy,0.6780,0.9562,0.7240
-test,mutual information,0.0070,0.0100,0.7324
+oof,1 - confidence,0.2994,0.4949,0.7871
+oof,entropy,0.7649,1.0799,0.7587
+oof,mutual information,0.0075,0.0100,0.6567
+test,1 - confidence,0.2994,0.5218,0.8295
+test,entropy,0.7709,1.1178,0.8011
+test,mutual information,0.0071,0.0097,0.7573

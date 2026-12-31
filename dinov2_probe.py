@@ -31,7 +31,7 @@ def features(model, dataset):
 def main():
     d = load_data(args.data)
     labels = d["labels"]
-    folds = get_folds(labels, args.folds, args.seed)
+    folds = get_folds(labels, d["groups"], args.folds, args.seed)
     out_dir = os.path.join(args.out, args.model)
     os.makedirs(out_dir, exist_ok=True)
 
@@ -47,9 +47,11 @@ def main():
     print(f"features: pool {X_pool.shape}, test {X_test.shape}")
 
     # linear classifier per fold, regularisation chosen by inner 5-fold cross-validation
+    groups = d["groups"]
     for k, (train_idx, val_idx) in enumerate(folds):
+        inner = get_folds(labels[train_idx], None if groups is None else groups[train_idx], 5, args.seed)
         clf = make_pipeline(StandardScaler(), LogisticRegressionCV(
-            Cs=np.logspace(-4, 1, 11), cv=5, scoring="neg_log_loss", class_weight="balanced", max_iter=5000))
+            Cs=np.logspace(-4, 1, 11), cv=inner, scoring="neg_log_loss", class_weight="balanced", max_iter=5000))
         clf.fit(X_pool[train_idx], labels[train_idx])
         oof, test = clf.predict_proba(X_pool[val_idx]), clf.predict_proba(X_test)
         print(f"{args.model} fold {k}: C {clf[-1].C_[0]:.4g}, "

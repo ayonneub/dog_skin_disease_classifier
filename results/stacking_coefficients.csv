@@ -1,7 +1,7 @@
 model,share,own_class_coef
-convnext_tiny,0.2157,1.0027
-efficientnet_b0,0.161,0.5201
-efficientnet_b2,0.1538,0.4871
-mobilenet_v3,0.1342,0.378
-resnet34,0.1942,0.6623
-resnet50,0.1411,0.6465
+convnext_tiny,0.2197,0.9169
+efficientnet_b0,0.1359,0.5856
+efficientnet_b2,0.2079,0.5956
+mobilenet_v3,0.135,0.4979
+resnet34,0.1768,0.4471
+resnet50,0.1247,0.4121

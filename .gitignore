@@ -5,3 +5,4 @@ logs/
 *.pth
 *.npy
 results*/failures/oof/*.jpg
+results*_v8/

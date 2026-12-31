@@ -1,8 +1,9 @@
 model,epochs_mean,epochs_min,epochs_max,best_epoch_mean,best_epoch_min,best_epoch_max,minutes
-convnext_tiny,22.0,19,31,14.3,5,24,11.7
-efficientnet_b0,23.4,19,29,15.4,2,22,11.0
-efficientnet_b2,25.9,19,40,18.3,2,37,12.9
-mobilenet_v3,23.7,18,28,11.4,2,21,11.5
-resnet34,22.7,18,33,14.7,7,26,10.6
-resnet50,20.1,18,23,13.1,11,16,9.8
-vit_b_16,21.2,19,26,13.4,5,19,18.0
+convnext_tiny,20.9,18,28,13.4,9,21,11.8
+efficientnet_b0,22.4,18,31,12.7,5,24,10.6
+efficientnet_b2,22.8,19,28,12.7,5,21,11.9
+mobilenet_v3,19.3,18,22,6.9,2,13,9.0
+resnet34,19.9,19,24,12.4,7,17,9.3
+resnet50,20.0,18,22,12.3,9,15,9.3
+vit_b_16,19.8,18,23,10.5,5,16,20.1
+dinov2_ft,22.2,18,26,10.0,1,19,58.9

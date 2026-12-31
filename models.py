@@ -1,3 +1,4 @@
+import torch
 import torch.nn as nn
 from torchvision import models
 
@@ -45,6 +46,10 @@ def build_model(name, num_classes=4):
         model = models.vit_b_16(weights="IMAGENET1K_V1")
         model.heads = mlp_head(model.hidden_dim, num_classes)
         head = model.heads
+    elif name == "dinov2_ft":
+        backbone = torch.hub.load("facebookresearch/dinov2", "dinov2_vitb14")
+        head = mlp_head(backbone.embed_dim, num_classes)
+        model = nn.Sequential(backbone, head)
     else:
         raise ValueError(f"unknown model: {name}")
     return model, head

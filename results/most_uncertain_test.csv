@@ -1,21 +1,21 @@
 rank,file,true,predicted,confidence,entropy,mutual_info
-1,test/healthy/mendeley__dog210505_01_02_27_pic0.jpg,healthy,fungal infection,0.329,1.338,0.0093
-2,test/bacterial dermatosis/mendeley__Dog210702_09_01_09_pic0.jpg,bacterial dermatosis,bacterial dermatosis,0.379,1.338,0.0085
-3,test/hypersensitivity dermatitis/kaggle__Hypersensitivity4_png_jpg.rf.39c6024140bb593c62f2b7ee6613bb45.jpg,hypersensitivity dermatitis,fungal infection,0.392,1.313,0.0167
-4,test/bacterial dermatosis/roboflow_v1__bacterial_252_jpg.rf.5c9f968f8ea3d016bbcacd0a32e3dfa9.jpg,bacterial dermatosis,bacterial dermatosis,0.417,1.300,0.0139
-5,test/hypersensitivity dermatitis/mendeley__Dog210622_01_01_39_pic0.jpg,hypersensitivity dermatitis,healthy,0.395,1.280,0.0071
-6,test/hypersensitivity dermatitis/roboflow_v1__hypersensitivity_126_jpg.rf.33ce30221ace8e846d8e593730ec295a.jpg,hypersensitivity dermatitis,hypersensitivity dermatitis,0.383,1.224,0.0094
-7,test/healthy/roboflow_v1__healthy_293_jpg.rf.403c83f6f67d6c52e599cfacc0a1aca2.jpg,healthy,hypersensitivity dermatitis,0.361,1.221,0.0099
-8,test/fungal infection/kaggle__FUNGAL-INFECTION_028_jpg.rf.9c45f2c538aade87219a99f083be3734.jpg,fungal infection,fungal infection,0.436,1.210,0.0131
-9,test/bacterial dermatosis/roboflow_v1__bacterial_122_jpg.rf.8ce95a50d74b421aec766b3658bcacd6.jpg,bacterial dermatosis,fungal infection,0.508,1.199,0.0135
-10,test/hypersensitivity dermatitis/roboflow_v1__hypersensitivity_368_jpg.rf.da7441fb7dab04976d0e184491dba3f0.jpg,hypersensitivity dermatitis,bacterial dermatosis,0.380,1.198,0.0145
-11,test/bacterial dermatosis/roboflow_v1__bacterial_250_jpg.rf.e4c6a070af3a8cf6ef9bb2afcd73e644.jpg,bacterial dermatosis,bacterial dermatosis,0.418,1.183,0.0124
-12,test/fungal infection/kaggle__FUNGAL-INFECTION_048_jpg.rf.714c6031f03df82b8780dde96dfa051b.jpg,fungal infection,bacterial dermatosis,0.507,1.182,0.0171
-13,test/hypersensitivity dermatitis/roboflow_v1__hypersensitivity_215_jpg.rf.079ecf75a2009b8f1d56cc6055ce358f.jpg,hypersensitivity dermatitis,hypersensitivity dermatitis,0.466,1.178,0.0112
-14,test/bacterial dermatosis/roboflow_v1__bacterial_46_jpg.rf.1f677661155f9bf63dafe0f446b93166.jpg,bacterial dermatosis,bacterial dermatosis,0.368,1.168,0.0148
-15,test/hypersensitivity dermatitis/roboflow_v1__hypersensitivity_268_jpg.rf.f97904151be0a2a919d1d990e9dc37b1.jpg,hypersensitivity dermatitis,hypersensitivity dermatitis,0.418,1.168,0.0096
-16,test/hypersensitivity dermatitis/roboflow_v1__hypersensitivity_57_jpg.rf.ce72b6dff5e312b83e1063daa1ca1044.jpg,hypersensitivity dermatitis,hypersensitivity dermatitis,0.488,1.166,0.0108
-17,test/hypersensitivity dermatitis/kaggle__B9781416056638000070_f007-042-9781416056638_jpg.rf.1d66184217e452817111e9bd8ab01b7e.jpg,hypersensitivity dermatitis,hypersensitivity dermatitis,0.561,1.159,0.0084
-18,test/fungal infection/roboflow_v1__fungal_43_jpg.rf.35456f895fadbec884b5c5faa3fd3dc0.jpg,fungal infection,fungal infection,0.371,1.156,0.0089
-19,test/hypersensitivity dermatitis/kaggle__15_jpg.rf.b031080bfdf69e79f467ae686b30f9f6.jpg,hypersensitivity dermatitis,hypersensitivity dermatitis,0.493,1.154,0.0078
-20,test/healthy/mendeley__Dog210629_08_02_15_pic0.jpg,healthy,healthy,0.549,1.145,0.0088
+1,test/fungal infection/kaggle__FUNGAL-INFECTION_047_png_jpg.rf.466b20f246e91452202f8a0053680b0e.jpg,fungal infection,healthy,0.319,1.366,0.0130
+2,test/healthy/mendeley__Dog210705_09_02_07_pic0.jpg,healthy,hypersensitivity dermatitis,0.330,1.364,0.0089
+3,test/hypersensitivity dermatitis/mendeley__Dog210625_05_02_30_pic0.jpg,hypersensitivity dermatitis,bacterial dermatosis,0.328,1.349,0.0078
+4,test/healthy/roboflow_v2__healthy_250_jpg.rf.da78a56ce160d3f9da14128f76bea1ed.jpg,healthy,hypersensitivity dermatitis,0.376,1.339,0.0080
+5,test/hypersensitivity dermatitis/roboflow_v1__hypersensitivity_186_jpg.rf.81457469facfbb52b8b13009d6d8aa23.jpg,hypersensitivity dermatitis,bacterial dermatosis,0.369,1.334,0.0100
+6,test/hypersensitivity dermatitis/mendeley__Dog210622_01_01_39_pic0.jpg,hypersensitivity dermatitis,hypersensitivity dermatitis,0.340,1.327,0.0076
+7,test/hypersensitivity dermatitis/mendeley__Dog210704_08_02_01_pic0.jpg,hypersensitivity dermatitis,bacterial dermatosis,0.400,1.323,0.0094
+8,test/hypersensitivity dermatitis/mendeley__Dog210627_08_01_22_pic0.jpg,hypersensitivity dermatitis,hypersensitivity dermatitis,0.404,1.322,0.0083
+9,test/fungal infection/kaggle__FUNGAL-INFECTION_071_jpg.rf.467648a19d7c1dcf3928cedbacfbde09.jpg,fungal infection,fungal infection,0.394,1.313,0.0127
+10,test/bacterial dermatosis/mendeley__Dog210624_08_02_35_pic0.jpg,bacterial dermatosis,hypersensitivity dermatitis,0.402,1.307,0.0093
+11,test/bacterial dermatosis/mendeley__Dog210628_11_01_16_pic0.jpg,bacterial dermatosis,hypersensitivity dermatitis,0.428,1.306,0.0092
+12,test/bacterial dermatosis/roboflow_v2__bacterial_171_jpg.rf.6b79dcda9abd87c00d05b5051c70ca4b.jpg,bacterial dermatosis,healthy,0.386,1.303,0.0151
+13,test/healthy/mendeley__Dog210628_01_02_18_pic0.jpg,healthy,healthy,0.395,1.303,0.0081
+14,test/hypersensitivity dermatitis/roboflow_v1__hypersensitivity_240_jpg.rf.5ed15f9fa6b85d9f58928b9a05f4030c.jpg,hypersensitivity dermatitis,bacterial dermatosis,0.344,1.302,0.0118
+15,test/fungal infection/roboflow_v1__fungal_57_jpg.rf.1d449ca928f0bbe638bb7d4acfd9d22a.jpg,fungal infection,fungal infection,0.371,1.295,0.0111
+16,test/fungal infection/kaggle__FUNGAL-INFECTION_060_jpg.rf.0056bb93430c85be20ab1a63a9168d32.jpg,fungal infection,fungal infection,0.399,1.294,0.0093
+17,test/fungal infection/mendeley__dog210430_08_01_30_pic0.jpg,fungal infection,healthy,0.368,1.286,0.0137
+18,test/fungal infection/mendeley__Dog210622_03_02_41_pic0.jpg,fungal infection,healthy,0.351,1.279,0.0084
+19,test/healthy/mendeley__dog210508_07_02_23_pic0.jpg,healthy,healthy,0.424,1.276,0.0096
+20,test/bacterial dermatosis/roboflow_v1__bacterial_247_jpg.rf.2a1b5523b5b73f54a70e7217efd5d029.jpg,bacterial dermatosis,hypersensitivity dermatitis,0.340,1.270,0.0112

@@ -1,7 +1,12 @@
 # Data
 
-952 photos in four classes, split into `train/` (640), `valid/` (122) and
-`test/` (190). `manifest.csv` lists the source of each photo.
+946 photos in four classes, split into `train/` (632), `valid/` (124) and
+`test/` (190). `manifest.csv` lists the source and group of each photo.
+
+Copies of one photo (crops, zooms, edits) and other shots of the same dog share
+a group in `groups.csv`. A group is never split between train/valid and test,
+and the cross-validation folds keep each group in one fold. Six photos whose
+copies carried different labels were removed (`dropped_conflicting_labels.csv`).
 
 The photos come from three public datasets:
 

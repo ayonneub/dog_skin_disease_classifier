@@ -62,7 +62,7 @@ def main():
     os.makedirs(args.results, exist_ok=True)
     d = load_data(args.data)
     labels, test_labels, classes = d["labels"], d["test_labels"], d["classes"]
-    folds = get_folds(labels, args.folds, args.seed)
+    folds = get_folds(labels, d["groups"], args.folds, args.seed)
     models = args.models
 
     oof, test, fold_test = {}, {}, {}
